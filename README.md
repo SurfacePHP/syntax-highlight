@@ -9,7 +9,8 @@
   <a href="#usage">Usage</a> ·
   <a href="src/SyntaxHighlight.php">PHP API</a> ·
   <a href="https://github.com/SurfacePHP/surface/blob/main/docs/plugins.md">Plugin guide</a> ·
-  <a href="LICENSE">MIT</a>
+  <a href="LICENSE">MIT</a> ·
+  <a href="#sponsors">Sponsors</a>
 </p>
 
 ## Installation
@@ -36,3 +37,7 @@ $snippet = SyntaxHighlight::code('example', 'echo 42;', 'php');
 The code is displayed as text, never executed. Unknown languages fall back to plain text.
 
 </details>
+
+## Sponsors
+
+**Fully funded by [Layeron](https://layeron.dev).** · [Open Collective](https://opencollective.com/surfacephp) · [Become a sponsor](https://github.com/SurfacePHP/surface#sponsors)
