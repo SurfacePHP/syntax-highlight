@@ -5,6 +5,10 @@
 <p align="center"><strong>Display highlighted source code without executing it.</strong></p>
 
 <p align="center">
+  <a href="https://packagist.org/packages/surfacephp/syntax-highlight"><img alt="Packagist downloads" src="https://img.shields.io/packagist/dt/surfacephp/syntax-highlight?style=flat-square&amp;logo=packagist"></a>
+</p>
+
+<p align="center">
   <a href="#installation">Installation</a> ·
   <a href="#usage">Usage</a> ·
   <a href="src/SyntaxHighlight.php">PHP API</a> ·
