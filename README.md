@@ -1,15 +1,38 @@
-# SurfacePHP SyntaxHighlight
+<p align="center">
+  <a href="https://github.com/SurfacePHP/surface"><img src="docs/banner.svg" alt="SurfacePHP Syntax Highlighting" width="100%"></a>
+</p>
 
-Native syntax highlighting for code blocks. Install `surfacephp/syntax-highlight` from a private Composer repository
-and rebuild your native app. The package selects the NSH `highlight`
-feature through Composer metadata. It requires a feature-aware SurfacePHP SDK.
+<p align="center"><strong>Display highlighted source code without executing it.</strong></p>
+
+<p align="center">
+  <a href="#installation">Installation</a> ·
+  <a href="#usage">Usage</a> ·
+  <a href="src/SyntaxHighlight.php">PHP API</a> ·
+  <a href="https://github.com/SurfacePHP/surface/blob/main/docs/plugins.md">Plugin guide</a> ·
+  <a href="LICENSE">MIT</a>
+</p>
+
+## Installation
+
+```sh
+composer require surfacephp/syntax-highlight
+```
+
+Rebuild with a SurfacePHP SDK that supports `highlight`.
+
+## Usage
+
+Add a read-only PHP snippet to your component tree:
 
 ```php
 use Surface\SyntaxHighlight\SyntaxHighlight;
 
-SyntaxHighlight::code('snippet', 'echo 42;', 'php');
+$snippet = SyntaxHighlight::code('example', 'echo 42;', 'php');
 ```
+
+<details>
+<summary>API notes and limitations</summary>
 
 The code is displayed as text, never executed. Unknown languages fall back to plain text.
 
-Use the returned node in your SurfacePHP component tree.
+</details>
